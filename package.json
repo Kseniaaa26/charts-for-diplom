@@ -1,0 +1,57 @@
+{
+  "name": "charts-for-diplom",
+  "version": "1.0.0",
+  "description": "Nuxt 4 приложение с графиками (ECharts, Element Plus) для дипломной работы",
+  "type": "module",
+  "keywords": [
+    "nuxt",
+    "vue",
+    "echarts",
+    "charts",
+    "element-plus"
+  ],
+  "license": "MIT",
+  "author": "",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "files": [
+    "app",
+    "assets",
+    "bad_charts",
+    "components",
+    "models",
+    "pages",
+    "plugins",
+    "public",
+    "stores",
+    "app.vue",
+    "nuxt.config.ts",
+    "tsconfig.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.2",
+    "@iconify/vue": "^5.0.0",
+    "@pinia/nuxt": "^0.11.3",
+    "echarts": "^6.0.0",
+    "element-plus": "^2.13.0",
+    "moment-timezone": "^0.6.0",
+    "nuxt": "^4.2.2",
+    "pinia": "^3.0.4",
+    "vue": "^3.5.25",
+    "vue-echarts": "^8.0.1",
+    "vue-router": "^4.6.4"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
